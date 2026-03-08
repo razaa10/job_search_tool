@@ -1,0 +1,6 @@
+venv/
+*.log
+*.xlsx
+.DS_Store
+__pycache__/
+*.pdf

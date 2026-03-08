@@ -1,0 +1,16 @@
+# ── Core (required) ────────────────────────────────────────────────────────────
+requests>=2.31.0          # HTTP requests
+beautifulsoup4>=4.12.0    # HTML parsing
+openpyxl>=3.1.0           # Excel output
+lxml>=5.0.0               # Faster BS4 parser (optional but recommended)
+
+# ── PDF parsing (required if resume is a PDF) ──────────────────────────────────
+pdfplumber>=0.10.0        # PDF text extraction
+
+# ── NLP / relevance scoring (optional, improves filtering) ────────────────────
+scikit-learn>=1.4.0       # TF-IDF cosine similarity
+numpy>=1.26.0             # Required by scikit-learn
+
+# ── Browser automation (optional, enables Wellfound / JS-heavy sites) ─────────
+selenium>=4.18.0          # Browser automation
+webdriver-manager>=4.0.0  # Auto-downloads ChromeDriver
